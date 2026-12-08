@@ -6,7 +6,7 @@
 
 **Especialización:** Monitoreo y Detección de Amenazas, Triage en Linux, Análisis de Tráfico de Red y Auditoría de Seguridad.
 
-**Certificación:** Google Cybersecurity Professional Certificate (en curso) | Estudiante de Ingeniería en Sistemas Computacionales.
+**Certificación:** Google Cybersecurity Professional Certificate (en curso — 5 de 9 cursos completados; cursando *Sound the Alarm: Detection and Response*) | Estudiante de Ingeniería en Sistemas Computacionales.
 
 ---
 
